@@ -40,7 +40,7 @@ patchedDependencies:
   nextra-theme-docs: patches/nextra-theme-docs.patch
 
 overrides:
-  undici: "^6.29.1"
+  "undici@6": "^6.29.1"
   "path-to-regexp@8": "^8.4.0"
   "path-to-regexp@6": "^6.3.0"
   tar: "^8.1.3"
